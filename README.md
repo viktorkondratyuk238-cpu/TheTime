@@ -6,7 +6,8 @@ uses an small MCU
 and its in an 3d printed shell.
 its size is abt 30x12x20mm
 
-its on an PCB which i made along the schematic in KiCAD.<img width="563" height="834" alt="image" src="https://github.com/user-attachments/assets/122859f5-b02a-4135-8b5d-f1430b24a357" />  <img width="760" height="860" alt="image" src="https://github.com/user-attachments/assets/66c657a2-ad06-42a5-8c35-b69d846c9ce8" />
+its on an PCB which i made along the schematic in KiCAD.<img width="576" height="832" alt="image" src="https://github.com/user-attachments/assets/6bad6378-3c9c-4e87-a277-470a6932e0b5" />
+<img width="760" height="860" alt="image" src="https://github.com/user-attachments/assets/66c657a2-ad06-42a5-8c35-b69d846c9ce8" />
 
 
 
