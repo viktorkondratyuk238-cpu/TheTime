@@ -14,3 +14,4 @@ its on an PCB which i made along the schematic in KiCAD.<img width="576" height=
 the 3d shell is made in Fusion.<img width="614" height="619" alt="image" src="https://github.com/user-attachments/assets/202f589f-f9f8-4959-92f6-0abccfd2edbc" />
 
 
+TheT1ime is just a dump of all the KiCAD and fusion files, its messy but it has all the footprints you might need for it
