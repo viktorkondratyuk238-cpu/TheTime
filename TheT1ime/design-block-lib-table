@@ -1,0 +1,4 @@
+(design_block_lib_table
+	(version 7)
+	(lib (name "SW.3dshapes") (type "KiCad") (uri "${KIPRJMOD}/SW.3dshapes") (options "") (descr ""))
+)

@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "GS2816C") (type "KiCad") (uri "${KIPRJMOD}/GS2816C.kicad_sym") (options "") (descr ""))
+)
