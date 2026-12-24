@@ -1,20 +1,21 @@
 # TheTime
-its a small pocket watch with HH MM using 7 segment displays.
+Its a small pocket watch with a tiny i2c oled screen, an attiny1616 MCU, powered by an CR2032 coin cell.
+It also features a crystal so it should drift by about 1 minute a month. it should last about a year if you dont light the screen to often. this is how the UI looks like
+<img width="342" height="666" alt="image" src="https://github.com/user-attachments/assets/f0294c65-0f24-40bd-b7fd-9764b4c1d797" />
 
-runs on an CR2032
-uses an small MCU
-and its in an 3d printed shell.
-its size is abt 27x12x23mm
-parts that arent in the BOM are an CR2032, an 3d enclosure
-its on an PCB which i made along the schematic in KiCAD.<img width="469" height="550" alt="image" src="https://github.com/user-attachments/assets/3e8c67dc-27c2-4d25-848c-4234dba2c055" />
+Its made on a custom PCB<img width="760" height="795" alt="image" src="https://github.com/user-attachments/assets/3c575a74-5f15-41c0-8f49-57bbf614aa74" />
+, that i designed myself. if you are making this project i recomend you buy the PCBs from either JLCPCB or PCBway. i bought mine from JLCPCB.
+the screen is bought from aliexpress, tho you might have similar ones near you. any I2C screen with 2.54mm pitch pins should work. you might just have to tweak the enclosure and firmware a bit.
+i recomend an 0.49 inch screen thats 32x64 pixels.
+for all the other components like the crystal, MCU, capacitors, resistors etc i recomend LCSC, tho if you can source it localy definetely do!
+<img width="342" height="666" alt="image" src="https://github.com/user-attachments/assets/ba75ca0b-2c5b-4cb9-96a3-e2dc65eaa28b" />
 
-<img width="584" height="813" alt="image" src="https://github.com/user-attachments/assets/3f7fcaf9-1d47-4d23-886f-e387b51bb032" />
-
-
-
-
-
-the 3d shell is made in Fusion.<img width="586" height="619" alt="image" src="https://github.com/user-attachments/assets/8c6ab93d-2bf8-4172-a2a2-e7afee1c3511" />
+as for the schematic, i made it myself with the help of Claude specificaly sonnet 5.5 (yeah i know ancient now isnt it? a whole week since 5.6 came out!)
+I made the schematic and PCB in KiCAD.<img width="843" height="671" alt="image" src="https://github.com/user-attachments/assets/3c32dc6c-a43a-4a7e-a883-1349c39747a2" />
 
 
-TheT1ime is just a dump of all the KiCAD and fusion files, its messy but it has all the footprints you might need for it
+<img width="659" height="475" alt="image" src="https://github.com/user-attachments/assets/f782d11c-f635-4e0d-a92d-efc1ba42245e" />
+To program it youll need an UPDI thing. just a thing that turns jumper cables into a USB.
+The coin cell you will use must be with solder pins, otherwise you need to have a spot soldering station.
+#requirments 
+you need to know how to solder. even if you have JLCPCB assemble it for you you still need to solder the screen, and battery to it.
