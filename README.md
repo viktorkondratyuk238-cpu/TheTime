@@ -19,3 +19,5 @@ To program it youll need an UPDI thing. just a thing that turns jumper cables in
 The coin cell you will use must be with solder pins, otherwise you need to have a spot soldering station.
 #requirments 
 you need to know how to solder. even if you have JLCPCB assemble it for you you still need to solder the screen, and battery to it.
+some items that arent in the BOM but you definetely need are: the screen, a battery, the enclosure (JLCPCB can make it for you or if you got a 3d printer make it yourself [id love to see someone CNC it!])
+also the UPDI conector thingy.
