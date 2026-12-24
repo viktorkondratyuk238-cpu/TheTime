@@ -8,7 +8,7 @@ Its made on a custom PCB<img width="760" height="795" alt="image" src="https://g
 the screen is bought from aliexpress, tho you might have similar ones near you. any I2C screen with 2.54mm pitch pins should work. you might just have to tweak the enclosure and firmware a bit.
 i recomend an 0.49 inch screen thats 32x64 pixels.
 for all the other components like the crystal, MCU, capacitors, resistors etc i recomend LCSC, tho if you can source it localy definetely do!
-<img width="342" height="666" alt="image" src="https://github.com/user-attachments/assets/ba75ca0b-2c5b-4cb9-96a3-e2dc65eaa28b" />
+
 
 as for the schematic, i made it myself with the help of Claude specificaly sonnet 5.5 (yeah i know ancient now isnt it? a whole week since 5.6 came out!)
 I made the schematic and PCB in KiCAD.<img width="843" height="671" alt="image" src="https://github.com/user-attachments/assets/3c32dc6c-a43a-4a7e-a883-1349c39747a2" />
